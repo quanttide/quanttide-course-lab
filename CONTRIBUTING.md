@@ -24,5 +24,3 @@ lab/                       # 实验现场
 bash lab/deploy.sh         # 构建、部署、启动服务
 bash lab/seed-demo.sh      # 创建演示数据
 ```
-
-详情见 [`ROADMAP.md`](ROADMAP.md)。
