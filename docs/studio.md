@@ -178,4 +178,4 @@ diff /tmp/before.txt /tmp/after.txt && echo "页面未变化" || echo "✅ 页�
 
 - 3 个专业：大数据微专业、AI应用开发、UI/UX设计
 - 4 个班级：浙理班级（active, 45人）、杭电班级（preparing, 32人）、线上周末班（active, 78人）、暑期集训营（preparing, 24人）
-- 1 个课时示例：「开发环境搭建」，含 3 个场景（Zed 安装、DeepSeek 密钥、Zed Agent 配置）
+- 1 个课时示例："开发环境搭建"，含 3 个场景（Zed 安装、DeepSeek 密钥、Zed Agent 配置）

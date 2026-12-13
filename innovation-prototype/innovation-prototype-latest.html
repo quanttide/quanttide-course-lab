@@ -1064,7 +1064,7 @@ input:focus-visible, textarea:focus-visible, select:focus-visible, button:focus-
         <div class="outro-body">
           <div class="outro-label">终局出口</div>
           <div class="outro-title">你的第一个商业项目</div>
-          <p class="outro-desc"><strong>微型创业 · 总部 vs 分公司</strong> — 自己选题 → 2周执行 → Sale 给总部。大作业不是「交作业」，而是「提案」。</p>
+          <p class="outro-desc"><strong>微型创业 · 总部 vs 分公司</strong> — 自己选题 → 2周执行 → Sale 给总部。大作业不是"交作业"，而是"提案"。</p>
         </div>
       </div>
 
@@ -2265,7 +2265,7 @@ function submitProposal(){
   var box = document.getElementById('pf-result');
   if(!payload.studentName.trim() || !payload.projectName.trim()){
     box.style.display='block';
-    box.innerHTML = '<div class="lb-tip" style="border-color:rgba(242,95,92,.4);background:rgba(242,95,92,.06)"><strong>还差一点：</strong>至少填写「姓名」和「项目名称」。</div>';
+    box.innerHTML = '<div class="lb-tip" style="border-color:rgba(242,95,92,.4);background:rgba(242,95,92,.06)"><strong>还差一点：</strong>至少填写"姓名"和"项目名称"。</div>';
     return;
   }
   var rec = {
@@ -2296,7 +2296,7 @@ function submitProposal(){
   var pct = document.getElementById('v4-progress-pct');
   if(pct) pct.textContent = '100%';
   box.style.display='block';
-  box.innerHTML = '<div class="lb-tip"><strong>✅ 立项已提交（无需审批）</strong>编号 ' + rec.id + '，于 ' + rec.submittedAt + ' 存入本机（浏览器本地存储）。后台「立项管理」/「学员管理」即可查看。状态：已提交。</div>';
+  box.innerHTML = '<div class="lb-tip"><strong>✅ 立项已提交（无需审批）</strong>编号 ' + rec.id + '，于 ' + rec.submittedAt + ' 存入本机（浏览器本地存储）。后台"立项管理"/"学员管理"即可查看。状态：已提交。</div>';
 }
 
 function mergeStudent(rec){
@@ -2366,7 +2366,7 @@ function deleteProposal(id){
   var rec = null;
   var list = getProposals().filter(function(p){ if(String(p.id) === String(id)){ rec = p; return false; } return true; });
   if(!rec) return;
-  if(!confirm('确定删除立项「' + rec.projectName + '」？将移入历史记录。')) return;
+  if(!confirm('确定删除立项"' + rec.projectName + '"？将移入历史记录。')) return;
   writeStore('qt-proposals', list);
   var hist = getHistory();
   hist.unshift({projectName: rec.projectName, studentName: rec.studentName, submittedAt: rec.submittedAt, directionType: rec.directionType, deletedAt: nowStr()});
