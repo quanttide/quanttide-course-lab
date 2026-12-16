@@ -1,3 +1,3 @@
 module github.com/quanttide/course-lab-provider
 
-go 1.26
+go 1.22
